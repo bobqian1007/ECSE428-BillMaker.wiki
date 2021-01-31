@@ -24,4 +24,6 @@
 ### Tasks:
 * Need to perform acceptance tests for backend
 * ((((((((((if we cant finish the code, we can just fake it til we make it)))))))))
-* Everyone should be doing one story at least: Sandra did task 7 and 8. -> separation through Hanwen and Zheng Yu.
+* Everyone should be doing one story at least: Sandra did S4 (Zheng Yu) and S7 (Hanwen)
+* Making the tables in the database
+* No need to do frontend
