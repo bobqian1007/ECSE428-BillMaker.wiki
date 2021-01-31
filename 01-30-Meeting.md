@@ -28,3 +28,5 @@
 * Write specific tasks in the TASK column in the [Sprint 1 Backlog](https://docs.google.com/spreadsheets/d/1mBKi1iPKIT2-FWgiXP4a6WQ0OUorD7vDXz75UEpmvKQ/edit?usp=sharing)
 * Making the tables in the database
 * No need to do frontend
+* Get someone to find same background statements inside the gherkins (then step definitions)
+> * problem with repeated step definition
