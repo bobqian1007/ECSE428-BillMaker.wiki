@@ -25,5 +25,6 @@
 * Need to perform acceptance tests for backend
 * ((((((((((if we cant finish the code, we can just fake it til we make it)))))))))
 * Everyone should be doing one story at least: Sandra did S4 (Zheng Yu) and S7 (Hanwen)
+* Write specific tasks in the TASK column in the [Sprint 1 Backlog](https://docs.google.com/spreadsheets/d/1mBKi1iPKIT2-FWgiXP4a6WQ0OUorD7vDXz75UEpmvKQ/edit?usp=sharing)
 * Making the tables in the database
 * No need to do frontend
